@@ -41,10 +41,10 @@ Use Compact/Small or hide panels if the full desk covers your chart. The panel d
 - [Pine installation walkthrough](https://proea.app/en/blog/how-to-add-pine-script-to-tradingview)
 - More open-source Pine v6, including ICT Killzones & Levels: [`srarr/proea-indicators`](https://github.com/srarr/proea-indicators)
 
-Drift Desk 1.3.0 is free here under MIT. Later releases (1.5.0 on 18 December 2026) and 18 more desks are in
+Drift Desk 1.3.0 is free here under MIT. Its later releases (1.5.0, from 1 October 2026) and 18 more desks are in
 [Pine Pro Library](https://proea.app/en/pine-library?utm_source=github&utm_medium=referral&utm_campaign=free_pine_pilot) ($49 once).
 
-The code and explanations here stand on their own; those links provide additional visual walkthroughs and related tools. Source usage does not require registration, a purchase, or a backlink.
+The code and explanations here stand on their own; the links above add visual walkthroughs, more open-source code and, in the library, paid desks. Source usage does not require registration, a purchase, or a backlink.
 
 ## Limits to read before interpreting the chart
 
