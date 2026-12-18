@@ -37,9 +37,12 @@ Use Compact/Small or hide panels if the full desk covers your chart. The panel d
 
 ## Documentation
 
-- [Visual Drift Desk manual](https://proea.app/en/free/drift-desk)
+- [Drift Desk on proea.app](https://proea.app/en/pine-library/drift-desk)
 - [Pine installation walkthrough](https://proea.app/en/blog/how-to-add-pine-script-to-tradingview)
-- [Browse the free tools](https://proea.app/free?utm_source=github&utm_medium=referral&utm_campaign=free_pine_pilot)
+- More open-source Pine v6, including ICT Killzones & Levels: [`srarr/proea-indicators`](https://github.com/srarr/proea-indicators)
+
+Drift Desk 1.3.0 is free here under MIT. Later releases (1.5.0 on 18 December 2026) and 18 more desks are in
+[Pine Pro Library](https://proea.app/en/pine-library?utm_source=github&utm_medium=referral&utm_campaign=free_pine_pilot) ($49 once).
 
 The code and explanations here stand on their own; those links provide additional visual walkthroughs and related tools. Source usage does not require registration, a purchase, or a backlink.
 
