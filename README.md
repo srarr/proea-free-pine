@@ -37,12 +37,12 @@ Use Compact/Small or hide panels if the full desk covers your chart. The panel d
 
 ## Documentation
 
-- [Drift Desk on proea.app](https://proea.app/en/pine-library/drift-desk)
-- [Pine installation walkthrough](https://proea.app/en/blog/how-to-add-pine-script-to-tradingview)
+- [Drift Desk on proea.app](https://proea.app/en/pine-library/drift-desk?utm_source=github&utm_medium=readme&utm_campaign=free_pine_pilot&utm_content=drift_desk)
+- [Pine installation walkthrough](https://proea.app/en/blog/how-to-add-pine-script-to-tradingview?utm_source=github&utm_medium=readme&utm_campaign=free_pine_pilot&utm_content=install_guide)
 - More open-source Pine v6, including ICT Killzones & Levels: [`srarr/proea-indicators`](https://github.com/srarr/proea-indicators)
 
 Drift Desk 1.3.0 is free here under MIT. Its later releases (1.5.0, from 1 October 2026) and 18 more desks are in
-[Pine Pro Library](https://proea.app/en/pine-library?utm_source=github&utm_medium=referral&utm_campaign=free_pine_pilot) ($49 once).
+[Pine Pro Library](https://proea.app/en/pine-library?utm_source=github&utm_medium=readme&utm_campaign=free_pine_pilot&utm_content=library) ($49 once).
 
 The code and explanations here stand on their own; the links above add visual walkthroughs, more open-source code and, in the library, paid desks. Source usage does not require registration, a purchase, or a backlink.
 
