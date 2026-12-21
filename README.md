@@ -1,8 +1,12 @@
-# Free Pine tools from ProEA Lab
+# Drift Desk: a free trend-trail indicator for TradingView (Pine Script v6, MIT)
 
-This repository starts with **Drift Desk 1.3.0**, an open-source Pine Script v6 indicator for reading candle pressure, a confirmed trend trail, and fixed paper-plan references on a TradingView chart.
+More free scripts, compiled on TradingView in CI: [srarr/proea-indicators](https://github.com/srarr/proea-indicators)
 
-The indicator is complete and works without a website account. It is an inspectable chart tool, not a validated profitable trading system. Source and documentation are licensed under [MIT](LICENSE).
+Drift Desk 1.3.0 scores the pressure in each candle from its open, high, low, close and volume. It draws a trend trail
+that flips only when a candle closes through it. When a flip passes its checks, it draws a paper plan on the chart:
+entry, stop, a 1R checkpoint and, by default, a 2R target. Copy one file into TradingView. No account needed.
+
+It is a chart-reading tool, not a proven trading system. Source and documentation are licensed under [MIT](LICENSE).
 
 ## Install Drift Desk
 
@@ -13,6 +17,8 @@ The indicator is complete and works without a website account. It is an inspecta
 5. Read the current state and the reason shown in the desk. A trail flip is only a candidate; it may fail the data, risk, optional checks, or paper-occupancy rules.
 
 Saving a personal script is different from publishing a community script. No public TradingView publication is claimed by this repository.
+
+If Drift Desk is useful on your charts, please star this repo so other traders can find it.
 
 ## What is included
 
@@ -37,12 +43,11 @@ Use Compact/Small or hide panels if the full desk covers your chart. The panel d
 
 ## Documentation
 
-- [Drift Desk on proea.app](https://proea.app/en/pine-library/drift-desk?utm_source=github&utm_medium=readme&utm_campaign=free_pine_pilot&utm_content=drift_desk)
-- [Pine installation walkthrough](https://proea.app/en/blog/how-to-add-pine-script-to-tradingview?utm_source=github&utm_medium=readme&utm_campaign=free_pine_pilot&utm_content=install_guide)
-- More open-source Pine v6, including ICT Killzones & Levels: [`srarr/proea-indicators`](https://github.com/srarr/proea-indicators)
+- [Drift Desk on proea.app](https://proea.app/en/pine-library/drift-desk?utm_source=github&utm_medium=readme&utm_campaign=proea_free_pine&utm_content=drift_desk)
+- [Pine installation walkthrough](https://proea.app/en/blog/how-to-add-pine-script-to-tradingview?utm_source=github&utm_medium=readme&utm_campaign=proea_free_pine&utm_content=install_guide)
 
 Drift Desk 1.3.0 is free here under MIT. Its later releases (1.5.0, from 1 October 2026) and 18 more desks are in
-[Pine Pro Library](https://proea.app/en/pine-library?utm_source=github&utm_medium=readme&utm_campaign=free_pine_pilot&utm_content=library) ($49 once).
+[Pine Pro Library](https://proea.app/en/pine-library?utm_source=github&utm_medium=readme&utm_campaign=proea_free_pine&utm_content=library) ($49 once).
 
 The code and explanations here stand on their own; the links above add visual walkthroughs, more open-source code and, in the library, paid desks. Source usage does not require registration, a purchase, or a backlink.
 
